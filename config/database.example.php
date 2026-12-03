@@ -1,0 +1,9 @@
+<?php
+// Copia este archivo como database.local.php y escribe los datos de tu servidor.
+return [
+    'host' => '127.0.0.1',
+    'port' => 3306,
+    'name' => 'dblibreria',
+    'user' => 'root',
+    'password' => '',
+];
